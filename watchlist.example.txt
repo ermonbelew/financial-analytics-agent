@@ -1,0 +1,6 @@
+# Example watchlist: one ticker per line. Copy to watchlist.txt and edit.
+AAPL
+MSFT
+NVDA
+AMD
+JPM

@@ -1,0 +1,8 @@
+# Day Trade Agent — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+alpaca-py>=0.33.0      # Official Alpaca SDK: trading + market data + options
+python-dotenv>=1.0.0   # Loads API keys from a .env file
+pandas>=2.0.0          # Data handling
+yfinance>=0.2.40       # Free price history, fundamentals, news (Yahoo Finance)
+lxml>=4.9.0            # Needed by pandas.read_html for the S&P 500 list
