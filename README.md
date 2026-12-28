@@ -38,6 +38,13 @@ trading can lose money quickly. If you run it, start on a paper account.
 - Live orders are refused unless the broker is created with
   `allow_live_orders=True`
 
+## In development
+
+An AI step for the research stage: a language model reads each day's headlines
+for the top candidates and returns a score and a one-sentence reason, in place
+of the keyword lists in `daytrader/research.py`. The rules and the risk manager
+will still make every trading decision. It is not in this repository yet.
+
 ## Where to look
 
 | File | What it holds |
