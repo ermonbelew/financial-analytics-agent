@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data / logs
+*.sqlite
+*.db
+logs/
+data/
+
+# Local runtime files
+watchlist.txt
+watchlist_catalyst.txt
+reports/
+STOP_TRADING
+.DS_Store
